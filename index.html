@@ -4,47 +4,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人主页</title>
+    <title>MathYan 的数学世界</title>
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
+    <!-- Background Animation Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MathYan<span class="dot">.</span></div>
+        </div>
+    </nav>
+
     <header class="hero">
         <div class="container">
-            <h1>你好，我是<span class="highlight">开发者</span></h1>
-            <p class="subtitle">热爱编程，探索几何与代码的奥秘</p>
-            <a href="#portfolio" class="btn-primary">查看作品</a>
+            <h1 class="fade-in">探索 <span class="highlight">数学</span> 之美</h1>
+            <p class="subtitle fade-in delay-1">让抽象的公式变得直观可见，带你领略几何与逻辑的奇妙世界。</p>
+            <a href="#portfolio" class="btn-primary fade-in delay-2">开始探索 <i class="fas fa-arrow-right"></i></a>
         </div>
     </header>
 
-    <section id="about" class="section">
+    <section id="about" class="section glass-panel">
         <div class="container">
-            <h2>关于我</h2>
-            <p>我是一名热爱技术的前端开发者。我喜欢用代码创造有趣、直观的交互体验。这个网站展示了我的一些个人项目。</p>
+            <h2>关于 MathYan</h2>
+            <p>大家好，我是 MathYan。作为一名数学老师，我一直致力于将枯燥的数学概念转化为生动有趣的互动体验。我相信，通过直观的演示和动手操作，每一个学生都能爱上数学。</p>
         </div>
     </section>
 
-    <section id="portfolio" class="section bg-light">
+    <section id="portfolio" class="section">
         <div class="container">
-            <h2>作品集</h2>
+            <h2>教学演示</h2>
             <div class="grid">
                 <div class="card">
-                    <div class="card-icon">
-                        <i class="fas fa-shapes"></i>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h3>几何旋转与角度</h3>
+                        <p>交互式几何演示：直角三角形旋转、动态角度标注与计算。帮助学生理解旋转变换与角度关系。</p>
+                        <a href="geometry.html" class="btn-secondary">进入演示 &rarr;</a>
                     </div>
-                    <h3>几何旋转演示</h3>
-                    <p>一个交互式的几何图形演示，展示了三角形旋转、角度计算和动态标注。</p>
-                    <a href="geometry.html" class="btn-secondary">体验演示 &rarr;</a>
                 </div>
-                <!-- 更多项目可以在这里添加 -->
+                <!-- Future projects placeholder -->
+                <div class="card coming-soon">
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>函数图像生成器</h3>
+                        <p>正在开发中... 敬请期待更多可视化数学工具。</p>
+                        <span class="tag">Coming Soon</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 个人主页. All rights reserved.</p>
+            <p>&copy; 2025 MathYan. 用 <i class="fas fa-heart" style="color: #ff4757;"></i> 和代码构建数学之美。</p>
         </div>
     </footer>
 </body>
