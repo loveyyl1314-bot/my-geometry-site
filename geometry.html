@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三角形旋转演示</title>
+    <link rel="stylesheet" href="geometry.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>三角形旋转角度演示</h1>
+        <div class="canvas-wrapper">
+            <canvas id="geoCanvas" width="800" height="600"></canvas>
+        </div>
+        <div class="controls">
+            <div class="control-group">
+                <button id="toggleBtn" class="btn">开始旋转</button>
+            </div>
+            <div class="control-group">
+                <label for="speedRange">旋转速度:</label>
+                <input type="range" id="speedRange" min="1" max="10" value="2">
+                <span id="speedValue">2</span>
+            </div>
+            <div class="control-group">
+                <label>旋转方向:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="direction" value="cw" checked> 顺时针</label>
+                    <label><input type="radio" name="direction" value="ccw"> 逆时针</label>
+                </div>
+            </div>
+            <div class="info-panel">
+                <p>AB 与 ED 的夹角: <span id="angleDisplay">0°</span></p>
+            </div>
+            <div class="control-group"
+                style="width: 100%; justify-content: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                <label for="targetAngle">设定夹角:</label>
+                <input type="number" id="targetAngle" min="0" max="180" placeholder="度数"
+                    style="width: 60px; padding: 4px;">
+                <button id="setAngleBtn" class="btn" style="padding: 0.4rem 1rem; font-size: 0.9rem;">跳转</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
